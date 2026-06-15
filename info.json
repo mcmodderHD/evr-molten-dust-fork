@@ -1,0 +1,16 @@
+{
+  "name": "evr-molten-dust-fork",
+  "version": "1.0.0",
+  "factorio_version": "2.0",
+  "title": "Extended Vanilla: Refining - Dust Melting Fork",
+  "author": "Fork: mcmodderHD, Original: AzraelBunn",
+  "contact": "",
+  "homepage": "",
+  "description": "An addon for Extended Vanilla: Refining that adds melting recipes for ore dusts. Adjusted so it does not need Factorio Experimental Version",
+  "dependencies": [
+    "base >= 2.0.76",
+    "ev-refining >= 3.5.1",
+    "! evr-molten-dust",
+    "? Krastorio2-spaced-out >= 1.6.18"
+  ]
+}
